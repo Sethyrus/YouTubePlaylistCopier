@@ -90,6 +90,8 @@ npm run dev
 
 Abre [http://localhost:3000](http://localhost:3000), pulsa "Conectar con Google" y prueba a copiar o importar una playlist.
 
+El archivo [`imports/example-playlist.json`](imports/example-playlist.json) muestra el formato de importación. La URL es ficticia: sustitúyela por la de un vídeo real antes de importar.
+
 Otros scripts disponibles: `npm run build`, `npm run start`, `npm run lint`.
 
 ## Limitaciones conocidas
